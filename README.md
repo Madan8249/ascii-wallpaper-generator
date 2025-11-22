@@ -19,7 +19,7 @@ This package generates a desktop wallpaper image with large ASCII-art text using
    ```
 3. Generate wallpaper and set it as desktop background:
    ```
-   python3 ascii_wallpaper.py --text "MADAN SOREN" --font banner3-D --width 1920 --height 1080 --outfile madan_banner3-D.png
+   python3 ascii_wallpaper.py --text "YOUR CUSTOM TEXT BACKGROUND" --font banner3-D --width 1920 --height 1080 --outfile madan_banner3-D.png
    
    ```
    ```
@@ -40,6 +40,6 @@ This package generates a desktop wallpaper image with large ASCII-art text using
 - For best visual results, use a monospaced TrueType font installed in Windows. The script attempts to use Consolas / Lucida Console if available.
 - The script is written to be simple and dependency-light.
 - Install all dependencies inside the python Virtual Environment
-- Run python code inside the virtual environment(venv) create virtual environment inside the project using `python3 -m venv venv`
+- Run python code inside the virtual environment(venv) create virtual environment inside the project using `python3 -m venv venv`command.
 - Active the Virtual Environment in your machine using `source venv/bin/activate` command.
 - Deactivate simple type `deactivate` command in running environment.
